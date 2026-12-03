@@ -102,7 +102,7 @@ for d in services/dns/*/; do
 done
 
 # Remove non-code content.
-rm -rf .github archive ./*.md
+rm -rf .github archive ./*.md VERSION
 
 # Sanity check: every required in-module dir must still exist.
 for d in $keep_dirs; do
