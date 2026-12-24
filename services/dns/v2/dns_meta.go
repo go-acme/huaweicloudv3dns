@@ -948,6 +948,10 @@ func GenReqDefForListPrivateZones() *def.HttpRequestDef {
 		WithName("RouterId").
 		WithJsonTag("router_id").
 		WithLocationType(def.Query))
+	reqDefBuilder.WithRequestField(def.NewFieldDef().
+		WithName("SharedStatus").
+		WithJsonTag("shared_status").
+		WithLocationType(def.Query))
 
 	requestDef := reqDefBuilder.Build()
 	return requestDef
@@ -1071,6 +1075,10 @@ func GenReqDefForListResolverRules() *def.HttpRequestDef {
 	reqDefBuilder.WithRequestField(def.NewFieldDef().
 		WithName("Marker").
 		WithJsonTag("marker").
+		WithLocationType(def.Query))
+	reqDefBuilder.WithRequestField(def.NewFieldDef().
+		WithName("SharedStatus").
+		WithJsonTag("shared_status").
 		WithLocationType(def.Query))
 
 	requestDef := reqDefBuilder.Build()
